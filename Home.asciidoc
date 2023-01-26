@@ -4,7 +4,8 @@ unlimited version
 
 **MainMenu:**
 
-* You Can Select your Sign 
+* You Can Select your Sign.
+* Control Create New Board.
 
 ****GameManager:****
 
